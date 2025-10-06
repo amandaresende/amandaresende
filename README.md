@@ -1,8 +1,9 @@
 # 👋 Olá, eu sou a Amanda!
 
-🎯 Desenvolvedora Front-End migrando para QA | Testes Manuais e Testes Automatizados  
+🎯 **Analista de Testes** | 🧩 **Certificada ISTQB CTFL**
 
 📌 **Atualmente estudando:**  
+- Jmeter para teste de performance
 - Cypress para testes E2E
 - Robot Framework
 - Selenium para automação de testes  
