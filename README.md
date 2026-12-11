@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou a Amanda!
 
-🎯 **Analista de Testes** | 🧩 **Certificada ISTQB CTFL** **ISTQB CT-GenAI**
+🎯 **Analista de Testes** | 🧩 **Certificada ISTQB CTFL** e **ISTQB CT-GenAI**
 
 📌 **Atualmente estudando:**  
 - Jmeter para teste de performance
